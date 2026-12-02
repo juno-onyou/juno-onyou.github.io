@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Marcellus&family=Jost:wght@300;400&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
-/*MARUBURI-START*/@font-face{font-family:"MaruBuri";font-weight:300;font-style:normal;font-display:block;src:local("MaruBuri-Light"),local("MaruBuri Light"),url(d25d28df26.woff) format("woff")}@font-face{font-family:"MaruBuri";font-weight:400;font-style:normal;font-display:block;src:local("MaruBuri-Regular"),local("MaruBuri Regular"),url(b93e2d839d.woff) format("woff")}@font-face{font-family:"MaruBuri";font-weight:600;font-style:normal;font-display:block;src:local("MaruBuri-SemiBold"),local("MaruBuri SemiBold"),url(84ea748f94.woff) format("woff")}/*MARUBURI-END*/
+/*MARUBURI-START*/@font-face{font-family:"MaruBuri";font-weight:300;font-style:normal;font-display:block;src:local("MaruBuri-Light"),local("MaruBuri Light"),url(766f8b4f9a.woff) format("woff")}@font-face{font-family:"MaruBuri";font-weight:400;font-style:normal;font-display:block;src:local("MaruBuri-Regular"),local("MaruBuri Regular"),url(98c1c3c0ef.woff) format("woff")}@font-face{font-family:"MaruBuri";font-weight:600;font-style:normal;font-display:block;src:local("MaruBuri-SemiBold"),local("MaruBuri SemiBold"),url(3906424b43.woff) format("woff")}/*MARUBURI-END*/
 /* Layout idea: a quiet, sunlit salon room. Full-width bands alternate plaster wall, paper, linen and one olive block;
    every heading sits on a hairline; photographs live in arches and frames. Single light theme by choice. */
 :root{
@@ -208,7 +208,7 @@ section{padding:clamp(64px,9vw,120px) 0}
 .lb button:focus-visible{outline:1px solid #2a251f;outline-offset:2px}
 @media(max-width:600px){.lb{grid-template-columns:0 1fr 0}.lb-nav{display:none}.lb-fig{padding:56px 8px 48px}}
 @media(max-width:860px){.wcards{grid-template-columns:1fr 1fr}.wfigs,.wfigs.n2,.wfigs.n4,.wfigs.n7,.wfigs.n8{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.wfigs{grid-template-columns:1fr}}
+@media(max-width:480px){.wfigs{grid-template-columns:1fr 1fr;gap:10px}}
 /* menu: one accordion row per category */
 .cats{border-top:1px solid var(--ink)}
 .cat{border-bottom:1px solid var(--line)}
@@ -629,7 +629,7 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
         <div class="wpanel-head"><p class="tag">Clinic & Spa</p><h3>클리닉 디자인</h3></div>
         
         <div class="wfigs n2">
-            <figure class="wfig"><div class="ph photo vid"><video src="spa.mp4" poster="28861a4c7f.jpg" muted autoplay loop playsinline preload="metadata" aria-label="림프순환 컴포트 헤드스파 영상"></video></div><figcaption><b>림프순환 컴포트 헤드스파</b></figcaption></figure>
+            <figure class="wfig"><div class="ph photo vid"><video src="spa.mp4" poster="28861a4c7f.jpg" muted autoplay loop playsinline preload="metadata" aria-label="프리미엄 헤드스파 영상"></video></div><figcaption><b>프리미엄 헤드스파</b></figcaption></figure>
             <figure class="wfig"><div class="ph photo vid"><video src="silk.mp4" poster="cb0d10cac2.jpg" muted autoplay loop playsinline preload="metadata" aria-label="실크 프레스 케어 영상"></video></div><figcaption><b>실크 프레스 케어</b></figcaption></figure>
         </div>
       </div>
@@ -705,12 +705,12 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
             <li class="it"><div class="nm">pH 결개선 전체염색<span class="tag-rec">디자이너 추천</span></div><div class="pr"><span class="was"><s>180,000</s> <em>10%</em></span><b>162,000</b></div><p class="ds">pH 밸런스로 색감의 선명도와 지속력을 높이는 전체염색</p><p class="len"><span>기장 추가</span>어깨 +30,000 · 가슴 +60,000</p></li>
             <li class="it"><div class="nm">퍼스널 맞춤 컬러</div><div class="pr"><b>150,000</b></div><p class="ds">얼굴빛과 분위기에 맞춘 디자인 컬러 · 단백질 두피보호제 포함</p><p class="len"><span>기장 추가</span>단계별 +30,000</p></li>
             <li class="it"><div class="nm">pH 결개선 탈색</div><div class="pr"><b>190,000</b></div><p class="ds">탈색 후 컬러가 깔끔하게 표현되는 pH 케어 탈색</p><p class="len"><span>기장 추가</span>미디움 +30,000 · 롱 +60,000 · 롱롱 +90,000</p></li>
-            <li class="it"><div class="nm">저속노화 뿌리염색</div><div class="pr"><b>150,000</b></div><p class="ds">1:1 퍼스널 상담 + 컬러디자인 + 맞춤샴푸 + 두피클렌징 클리닉 · 뿌리염색 시에만 가능</p></li>
+            <li class="it"><div class="nm">저속노화 뿌리염색</div><div class="pr"><b>150,000</b></div><p class="ds">1:1 퍼스널 상담 + 컬러디자인 + 맞춤샴푸 + 두피클렌징 클리닉 · 뿌리염색 시에만 가능</p><p class="len"><span>기장 추가</span>2cm 이상 +10,000</p></li>
             <li class="it"><div class="nm">디자인탈색 컬러</div><div class="pr"><b>180,000</b></div><p class="ds">하이라이트·솜브레 디자인, 토닝 포함 · 남성 150,000, 뿌리 130,000</p><p class="len"><span>기장 추가</span>어깨·가슴 +30,000</p></li>
             <li class="it"><div class="nm">남성 디자인 컬러</div><div class="pr"><b>130,000</b></div><p class="ds">이미지에 어울리는 포인트 컬러 · 단백질 두피보호제 포함</p></li>
             <li class="it"><div class="nm">얼룩 없는 뿌리탈색</div><div class="pr"><b>120,000</b></div><p class="ds">자란 뿌리만 기존 컬러와 자연스럽게 이어지도록 · 페이퍼 작업 시 +30,000</p></li>
             <li class="it"><div class="nm">토닝컬러</div><div class="pr"><b>100,000</b></div><p class="ds">탈색 후 노란기와 탁해진 색감 정리 · 염색 후 3주 이내 재방문 80,000</p></li>
-            <li class="it"><div class="nm">뿌리염색</div><div class="pr"><b>100,000</b></div><p class="ds">단백질 두피보호제 포함 · 2cm 미만 기준 +10,000</p></li>
+            <li class="it"><div class="nm">뿌리염색</div><div class="pr"><b>100,000</b></div><p class="ds">단백질 두피보호제 포함</p><p class="len"><span>기장 추가</span>2cm 이상 +10,000</p></li>
           </ul>
         </details>
         <details class="cat" id="menu-perm">
@@ -763,7 +763,7 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
           <ul class="items">
             <li class="it"><div class="nm">업스타일</div><div class="pr"><b>120,000</b></div><p class="ds">세미 업스타일 90,000</p></li>
             <li class="it"><div class="nm">여자 스타일링</div><div class="pr"><b>40,000</b></div><p class="ds">웨이브 또는 볼륨 드라이</p></li>
-            <li class="it"><div class="nm">남자 스타일링</div><div class="pr"><b>30,000</b></div><p class="ds">볼륨과 방향을 잡아주는 드라이</p></li>
+            <li class="it"><div class="nm">남자 스타일링</div><div class="pr"><b>30,000</b></div><p class="ds">볼륨과 방향을 잡아 주는 드라이</p></li>
             <li class="it"><div class="nm">혼주·신부 전용 샴푸</div><div class="pr"><b>45,000</b></div><p class="ds">업스타일 고정제와 핀 제거 · 라벤더 두피영양 클리닉 +20,000</p></li>
             <li class="it"><div class="nm">성형샴푸</div><div class="pr"><b>40,000</b></div><p class="ds">성형 후 예민한 두피와 모발을 위한 맞춤 샴푸</p></li>
             <li class="it"><div class="nm">샴푸</div><div class="pr"><b>20,000</b></div><p class="ds">샴푸 후 가벼운 손질 · 성형·붙임머리 +20,000</p></li>
@@ -781,8 +781,8 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
               <h3 id="perk-member"><span class="en">Membership</span>JUNO 멤버십</h3>
               <dl>
                 <div><dt>BLACK</dt><dd><b>20%</b> 연간 실적 300만 원 이상 · 생일 40% 쿠폰</dd></div>
-                <div><dt>RED</dt><dd><b>15%</b> 연간 실적 200만 원 이상</dd></div>
-                <div><dt>BLUE</dt><dd><b>10%</b> 가입 후 재방문 시</dd></div>
+                <div><dt>RED</dt><dd><b>15%</b> 연간 실적 200만 원 이상 · 생일 30% 쿠폰</dd></div>
+                <div><dt>BLUE</dt><dd><b>10%</b> 가입 후 재방문 시 · 생일 30% 쿠폰</dd></div>
               </dl>
             </div>
             <div class="perk" aria-labelledby="perk-premium">
@@ -797,8 +797,8 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
               <h3 id="perk-pass"><span class="en">Pass</span>프리미엄 횟수권</h3>
               <dl>
                 <div><dt>10회권</dt><dd><b>15%</b> 할인 + 1회 업그레이드</dd></div>
-                <div><dt>5회권</dt><dd><b>15%</b> 할인</dd></div>
-                <div><dt>3회권</dt><dd><b>10%</b> 할인</dd></div>
+                <div><dt>5회권</dt><dd><b>10%</b> 할인</dd></div>
+                <div><dt>3회권</dt><dd><b>5%</b> 할인</dd></div>
               </dl>
             </div>
           </div>
@@ -851,7 +851,7 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
           <p class="off">멤버십 등급별 30% · 40% 할인</p>
         </li>
       </ul>
-      <p class="fine">가족, 지인, 친구와 함께 쓸 수 있고 제품 구매에도 사용할 수 있습니다. 자세한 구성과 혜택은 매장에서 안내해 드립니다.</p>
+      <p class="fine">회원권 및 횟수권은 가족, 지인, 친구와 함께 쓸 수 있고 제품 구매에도 사용할 수 있습니다. 자세한 구성과 혜택은 매장에서 안내해 드립니다.</p>
     </div>
   </section>
 
@@ -862,13 +862,13 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
           <p class="eyebrow">Process</p>
           <h2 class="kr-title">첫 방문은 이렇게 진행됩니다</h2>
         </div>
-        <p class="lede">원하는 스타일 사진과 평소 손질 방법을 알려주시면 상담이 정확해집니다.</p>
+        <p class="lede">원하는 스타일 사진과 평소 손질 방법을 알려 주시면 상담이 정확해집니다.</p>
       </div>
       <ol class="steps">
         <li><h3>상담</h3><p>작성하신 상담 차트를 토대로 피부톤과 분위기, 두피와 모발 상태를 보고 디테일한 디자인 상담을 진행합니다.</p></li>
         <li><h3>디자인 제안</h3><p>가능한 스타일과 소요 시간, 금액을 시술 전에 말씀드립니다.</p></li>
         <li><h3>시술</h3><p>상담에서 정한 디자인대로 마무리까지 꼼꼼하게 시술합니다.</p></li>
-        <li><h3>홈케어 안내</h3><p>집에서의 관리 방법과 다음 방문 시기를 알려드립니다.</p></li>
+        <li><h3>홈케어 안내</h3><p>집에서의 관리 방법과 다음 방문 시기를 알려 드립니다.</p></li>
       </ol>
     </div>
   </section>
@@ -878,7 +878,7 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
       <div>
         <p class="eyebrow">Reservation</p>
         <h2>예약은 <em>100%</em><br>사전 예약제입니다</h2>
-        <p class="lede">원하는 날짜와 시술, 현재 머리 사진을 보내주시면 가능한 시간을 답해드립니다. 변경과 취소는 하루 전까지 부탁드립니다.</p>
+        <p class="lede">원하는 날짜와 시술, 현재 머리 사진을 보내 주시면 가능한 시간을 답해 드립니다. 변경과 취소는 하루 전까지 부탁드립니다.</p>
         <ul class="channels">
           <li><a href="https://m.booking.naver.com/booking/13/bizes/1544765/items/7225370?area=plt&amp;lang=ko&amp;tab=book&amp;theme=place" target="_blank" rel="noopener"><span><span class="nm">네이버 예약</span><span class="en">Naver Booking</span></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M8 6h10v10"/></svg></a></li>
           <li><a href="https://pf.kakao.com/_xjPQcn/chat" target="_blank" rel="noopener"><span><span class="nm">카카오톡 채널</span><span class="en">KakaoTalk</span></span><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18L18 6M8 6h10v10"/></svg></a></li>
@@ -888,7 +888,8 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
       <dl class="info">
         <div><dt>살롱</dt><dd>준오헤어 마포 해링턴점</dd></div>
         <div><dt>주소</dt><dd>서울특별시 마포구 마포대로 92<br>(도화동 효성 해링턴 스퀘어) B동 2층 4호</dd></div>
-        <div><dt>영업시간</dt><dd>10:00–20:00 · 마지막 커트 예약 19:30<br>월요일 휴무</dd></div>
+        <div><dt>영업시간</dt><dd>10:00–20:00<br>월요일 휴무</dd></div>
+        <div><dt>마지막 예약</dt><dd>커트 19:30 · 펌 18:00<br>컬러 18:30 · 클리닉 18:30</dd></div>
         <div><dt>전화</dt><dd><a href="tel:023620605">02-362-0605</a></dd></div>
         <div><dt>주차</dt><dd>건물 주차장 3시간 지원</dd></div>
       </dl>
@@ -968,6 +969,24 @@ footer .wrap{justify-content:center;gap:8px 28px;font:400 11px/1.6 var(--cap);le
   box.addEventListener('touchstart',function(e){if(busy)return;x0=e.touches[0].clientX;dx=0;},{passive:true});
   box.addEventListener('touchmove',function(e){if(x0===null||!cur)return;dx=e.touches[0].clientX-x0;place(cur,dx,false);},{passive:true});
   box.addEventListener('touchend',function(){if(x0===null)return;x0=null;if(Math.abs(dx)>50)go(dx<0?1:-1);else{dx=0;if(cur)place(cur,0,true);}});
+})();
+</script>
+<script>
+/* keep muted videos playing on phones: start them when visible, retry on the first touch or scroll */
+(function(){
+  var vids=[].slice.call(document.querySelectorAll('.wy-item video, .wfig video'));
+  if(!vids.length)return;
+  function play(v){v.muted=true;v.defaultMuted=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('webkit-playsinline','');
+    if(v.paused){var r=v.play();if(r&&r.catch)r.catch(function(){});}}
+  var seen=new Set();
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){seen.add(e.target);play(e.target);}else{seen.delete(e.target);}});},{rootMargin:'200px 0px'});
+    vids.forEach(function(v){io.observe(v);});
+  }else{vids.forEach(play);}
+  function kick(){vids.forEach(function(v){if(!('IntersectionObserver' in window)||seen.has(v))play(v);});}
+  ['touchstart','touchend','scroll','click'].forEach(function(t){window.addEventListener(t,kick,{passive:true});});
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)kick();});
+  vids.forEach(function(v){v.addEventListener('pause',function(){if(!document.hidden&&seen.has(v)&&!v.closest('.lb'))setTimeout(function(){play(v);},300);});});
 })();
 </script>
 </body>
